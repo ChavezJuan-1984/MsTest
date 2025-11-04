@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\juanj\\OneDrive\\Desktop\\Metodologia\\GestorTareas_3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{37AA4D81-6644-4597-9BF7-757655451FEC}|GestorTareas.Test\\GestorTareas.Test.csproj|c:\\users\\juanj\\onedrive\\desktop\\metodologia\\gestortareas_3\\gestortareas.test\\gestortareastest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37AA4D81-6644-4597-9BF7-757655451FEC}|GestorTareas.Test\\GestorTareas.Test.csproj|solutionrelative:gestortareas.test\\gestortareastest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C4DDDD9-FA4A-4C6C-80E0-432C72B2E2CA}|GestorTareas_3\\GestorTareas_3.csproj|c:\\users\\juanj\\onedrive\\desktop\\metodologia\\gestortareas_3\\gestortareas_3\\tarea.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C4DDDD9-FA4A-4C6C-80E0-432C72B2E2CA}|GestorTareas_3\\GestorTareas_3.csproj|solutionrelative:gestortareas_3\\tarea.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37AA4D81-6644-4597-9BF7-757655451FEC}|GestorTareas.Test\\GestorTareas.Test.csproj|c:\\users\\juanj\\onedrive\\desktop\\metodologia\\gestortareas_3\\gestortareas.test\\mstestsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37AA4D81-6644-4597-9BF7-757655451FEC}|GestorTareas.Test\\GestorTareas.Test.csproj|solutionrelative:gestortareas.test\\mstestsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C4DDDD9-FA4A-4C6C-80E0-432C72B2E2CA}|GestorTareas_3\\GestorTareas_3.csproj|c:\\users\\juanj\\onedrive\\desktop\\metodologia\\gestortareas_3\\gestortareas_3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C4DDDD9-FA4A-4C6C-80E0-432C72B2E2CA}|GestorTareas_3\\GestorTareas_3.csproj|solutionrelative:gestortareas_3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C4DDDD9-FA4A-4C6C-80E0-432C72B2E2CA}|GestorTareas_3\\GestorTareas_3.csproj|c:\\users\\juanj\\onedrive\\desktop\\metodologia\\gestortareas_3\\gestortareas_3\\gestortareas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C4DDDD9-FA4A-4C6C-80E0-432C72B2E2CA}|GestorTareas_3\\GestorTareas_3.csproj|solutionrelative:gestortareas_3\\gestortareas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GestorTareasTest.cs",
+              "DocumentMoniker": "C:\\Users\\juanj\\OneDrive\\Desktop\\Metodologia\\GestorTareas_3\\GestorTareas.Test\\GestorTareasTest.cs",
+              "RelativeDocumentMoniker": "GestorTareas.Test\\GestorTareasTest.cs",
+              "ToolTip": "C:\\Users\\juanj\\OneDrive\\Desktop\\Metodologia\\GestorTareas_3\\GestorTareas.Test\\GestorTareasTest.cs",
+              "RelativeToolTip": "GestorTareas.Test\\GestorTareasTest.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T00:13:42.748Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MSTestSettings.cs",
+              "DocumentMoniker": "C:\\Users\\juanj\\OneDrive\\Desktop\\Metodologia\\GestorTareas_3\\GestorTareas.Test\\MSTestSettings.cs",
+              "RelativeDocumentMoniker": "GestorTareas.Test\\MSTestSettings.cs",
+              "ToolTip": "C:\\Users\\juanj\\OneDrive\\Desktop\\Metodologia\\GestorTareas_3\\GestorTareas.Test\\MSTestSettings.cs",
+              "RelativeToolTip": "GestorTareas.Test\\MSTestSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T00:09:33.299Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\juanj\\OneDrive\\Desktop\\Metodologia\\GestorTareas_3\\GestorTareas_3\\Program.cs",
+              "RelativeDocumentMoniker": "GestorTareas_3\\Program.cs",
+              "ToolTip": "C:\\Users\\juanj\\OneDrive\\Desktop\\Metodologia\\GestorTareas_3\\GestorTareas_3\\Program.cs",
+              "RelativeToolTip": "GestorTareas_3\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T00:01:07.257Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GestorTareas.cs",
+              "DocumentMoniker": "C:\\Users\\juanj\\OneDrive\\Desktop\\Metodologia\\GestorTareas_3\\GestorTareas_3\\GestorTareas.cs",
+              "RelativeDocumentMoniker": "GestorTareas_3\\GestorTareas.cs",
+              "ToolTip": "C:\\Users\\juanj\\OneDrive\\Desktop\\Metodologia\\GestorTareas_3\\GestorTareas_3\\GestorTareas.cs",
+              "RelativeToolTip": "GestorTareas_3\\GestorTareas.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwAIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T00:00:37.971Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Tarea.cs",
+              "DocumentMoniker": "C:\\Users\\juanj\\OneDrive\\Desktop\\Metodologia\\GestorTareas_3\\GestorTareas_3\\Tarea.cs",
+              "RelativeDocumentMoniker": "GestorTareas_3\\Tarea.cs",
+              "ToolTip": "C:\\Users\\juanj\\OneDrive\\Desktop\\Metodologia\\GestorTareas_3\\GestorTareas_3\\Tarea.cs",
+              "RelativeToolTip": "GestorTareas_3\\Tarea.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAIwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T23:59:43.956Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
